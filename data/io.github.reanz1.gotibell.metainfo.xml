@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.reanz1.gotibell</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Gotibell</name>
+  <summary>Gotify messages in your system tray</summary>
+  <developer id="io.github.reanz1">
+    <name>Reanz1</name>
+  </developer>
+  <description>
+    <p>Gotibell is an unofficial client for Gotify, the self-hosted push message server. It stays in the system tray and shows new messages as desktop notifications.</p>
+    <ul>
+      <li>Click the tray icon to see your messages, or open them in a normal window</li>
+      <li>Notifications follow the priority of each message</li>
+      <li>A mark on the tray icon shows that there are unread messages</li>
+      <li>Markdown, images and links, with copy, delete and clear all</li>
+      <li>The client token is stored in the system keyring</li>
+    </ul>
+    <p>You need a Gotify server and a client token. Gotibell is not affiliated with the Gotify project.</p>
+  </description>
+  <url type="homepage">https://github.com/Reanz1/gotibell</url>
+  <url type="bugtracker">https://github.com/Reanz1/gotibell/issues</url>
+  <url type="vcs-browser">https://github.com/Reanz1/gotibell</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Messages with Markdown and images</caption>
+      <image>https://raw.githubusercontent.com/Reanz1/gotibell/v0.3.1/docs/screenshots/messages-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Follows the dark theme of your desktop</caption>
+      <image>https://raw.githubusercontent.com/Reanz1/gotibell/v0.3.1/docs/screenshots/messages-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Settings, with a choice of tray icons</caption>
+      <image>https://raw.githubusercontent.com/Reanz1/gotibell/v0.3.1/docs/screenshots/settings.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">io.github.reanz1.gotibell.desktop</launchable>
+  <provides>
+    <binary>gotibell-kde</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.3.1" date="2026-12-30">
+      <description>
+        <p>First public version. The application ID is final now, so sign in once more if you used an earlier version. Very large messages, tables and images can no longer slow the app down.</p>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-12-28">
+      <description>
+        <p>Six tray icons to choose from, in colour or in the colour of the panel.</p>
+      </description>
+    </release>
+    <release version="0.2.1" date="2026-12-28">
+      <description>
+        <p>New logo and tray icons.</p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-28">
+      <description>
+        <p>You can accept the self-signed certificate of your own server.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-28">
+      <description>
+        <p>First version, for KDE Plasma.</p>
+      </description>
+    </release>
+  </releases>
+</component>

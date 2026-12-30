@@ -1,0 +1,16 @@
+[package]
+name = "gotibell-kde"
+description = "Unofficial Gotify client for the KDE Plasma system tray"
+version = "0.3.1"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/Reanz1/gotibell"
+
+[dependencies]
+cxx = "1"
+cxx-qt = "0.10"
+cxx-qt-lib = { version = "0.10", features = ["qt_gui", "qt_qml"] }
+gotibell-core = { path = "../gotibell-core" }
+
+[build-dependencies]
+cxx-qt-build = "0.10"

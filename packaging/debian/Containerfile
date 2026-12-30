@@ -1,0 +1,9 @@
+# Debian 13 has a Rust that is too old, so this uses the official Rust image.
+FROM docker.io/library/rust:1-slim-trixie
+# readline-common copies a default file with its ACLs, which fails in rootless
+# Podman when the container storage inherits ACLs. It skips an existing file.
+RUN touch /etc/inputrc \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends \
+        build-essential debhelper cmake qt6-base-dev qt6-declarative-dev \
+    && rm -rf /var/lib/apt/lists/*

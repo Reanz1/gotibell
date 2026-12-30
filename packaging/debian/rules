@@ -1,0 +1,26 @@
+#!/usr/bin/make -f
+# The Rust dependencies are in the source archive. The build needs no network.
+%:
+	dh $@
+
+override_dh_auto_configure:
+
+override_dh_auto_build:
+	cargo build --release --locked --offline -p gotibell-kde
+
+override_dh_auto_test:
+	cargo test --release --locked --offline -p gotibell-core --lib
+
+# Debian keeps license texts below /usr/share/doc.
+override_dh_auto_install:
+	./install.sh --prefix /usr --destdir debian/gotibell-kde
+	rm -r debian/gotibell-kde/usr/share/licenses
+
+override_dh_installdocs:
+	dh_installdocs THIRD-PARTY-LICENSES
+
+override_dh_auto_clean:
+
+# Cargo checks every file in vendor, also the *.orig files dh_clean would delete.
+override_dh_clean:
+	dh_clean -Xvendor

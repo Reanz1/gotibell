@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Gotibell
+GenericName=Gotify Client
+Comment=Shows messages from your Gotify server in the system tray
+Exec=gotibell-kde
+Icon=io.github.reanz1.gotibell
+Terminal=false
+Categories=Network;Qt;KDE;
+Keywords=gotify;notifications;push;messages;
+StartupNotify=true
+X-GNOME-UsesNotifications=true

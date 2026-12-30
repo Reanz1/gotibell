@@ -1,0 +1,31 @@
+# Maintainer: Reanz1 <194187651+Reanz1@users.noreply.github.com>
+pkgname=gotibell-kde
+pkgver=0.3.1
+pkgrel=1
+pkgdesc='Unofficial Gotify client for the KDE Plasma system tray'
+arch=('x86_64')
+url='https://github.com/Reanz1/gotibell'
+license=('MIT' 'Apache-2.0' 'BSD-3-Clause' 'ISC' 'Unicode-3.0' 'Unlicense' 'Zlib')
+depends=('gcc-libs' 'glibc' 'hicolor-icon-theme' 'kirigami' 'layer-shell-qt'
+         'qqc2-desktop-style' 'qt6-base' 'qt6-declarative' 'qt6-svg')
+makedepends=('cargo' 'cmake')
+# C code in the Rust dependencies does not link with makepkg's LTO flags.
+options=('!lto' '!debug')
+# From packaging/build.sh. It includes the Rust dependencies.
+source=("gotibell-$pkgver.tar.xz")
+sha256sums=('SKIP')
+
+build() {
+    cd "gotibell-$pkgver"
+    cargo build --release --locked --offline -p gotibell-kde
+}
+
+check() {
+    cd "gotibell-$pkgver"
+    cargo test --release --locked --offline -p gotibell-core --lib
+}
+
+package() {
+    cd "gotibell-$pkgver"
+    ./install.sh --prefix /usr --destdir "$pkgdir"
+}

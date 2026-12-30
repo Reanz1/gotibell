@@ -1,0 +1,7 @@
+FROM docker.io/library/archlinux:latest
+RUN pacman -Syu --disable-download-timeout --noconfirm --needed base-devel rust cmake qt6-base qt6-declarative \
+        kirigami qqc2-desktop-style layer-shell-qt \
+    && pacman -Scc --noconfirm \
+    && useradd -m build
+# makepkg refuses to run as root.
+USER build

@@ -1,0 +1,30 @@
+gotibell (0.3.1-1) unstable; urgency=medium
+
+  * Final application ID. Sign in once more after the update.
+  * Limits for very large messages, tables and images.
+
+ -- Reanz1 <194187651+Reanz1@users.noreply.github.com>  Wed, 30 Dec 2026 06:00:00 +0000
+
+gotibell (0.3.0-1) unstable; urgency=medium
+
+  * Six tray icons to choose from, in colour or in the colour of the panel.
+
+ -- Reanz1 <194187651+Reanz1@users.noreply.github.com>  Mon, 28 Dec 2026 15:00:00 +0000
+
+gotibell (0.2.1-1) unstable; urgency=medium
+
+  * New logo and tray icons.
+
+ -- Reanz1 <194187651+Reanz1@users.noreply.github.com>  Mon, 28 Dec 2026 14:00:00 +0000
+
+gotibell (0.2.0-1) unstable; urgency=medium
+
+  * Option to accept a self-signed certificate.
+
+ -- Reanz1 <194187651+Reanz1@users.noreply.github.com>  Mon, 28 Dec 2026 13:00:00 +0000
+
+gotibell (0.1.0-1) unstable; urgency=medium
+
+  * First version.
+
+ -- Reanz1 <194187651+Reanz1@users.noreply.github.com>  Mon, 28 Dec 2026 12:00:00 +0000

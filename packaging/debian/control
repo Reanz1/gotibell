@@ -1,0 +1,32 @@
+Source: gotibell
+Section: net
+Priority: optional
+Maintainer: Reanz1 <194187651+Reanz1@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qt6-declarative-dev
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://github.com/Reanz1/gotibell
+Vcs-Browser: https://github.com/Reanz1/gotibell
+Vcs-Git: https://github.com/Reanz1/gotibell.git
+
+Package: gotibell-kde
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+ ca-certificates,
+ hicolor-icon-theme,
+ qml6-module-org-kde-desktop,
+ qml6-module-org-kde-kirigami,
+ qml6-module-org-kde-layershell,
+ qml6-module-qtquick,
+ qml6-module-qtquick-controls,
+ qml6-module-qtquick-layouts,
+ qml6-module-qtquick-templates,
+ qml6-module-qtquick-window,
+ qt6-svg-plugins,
+ qt6-wayland
+Description: Unofficial Gotify client for the KDE Plasma system tray
+ Gotibell shows the messages of your Gotify server in the KDE Plasma system
+ tray and as desktop notifications.
+ .
+ You need a Gotify server and a client token. Gotibell is not affiliated with
+ the Gotify project.
