@@ -23,7 +23,7 @@ Click the tray icon to see your messages. New messages also arrive as normal sys
 
 ## Packages (KDE)
 
-There are no downloads yet. `packaging/build.sh` builds every package in containers and puts them in `dist/`:
+Download a package for x86-64 from the [latest release](https://github.com/Reanz1/gotibell/releases/latest):
 
 | File | For | Install |
 |---|---|---|
@@ -32,6 +32,9 @@ There are no downloads yet. `packaging/build.sh` builds every package in contain
 | `.pkg.tar.zst` | Arch Linux | `sudo pacman -U gotibell-kde-*.pkg.tar.zst` |
 | `.flatpak` | Any distribution | `flatpak install --user ./gotibell-kde-*.flatpak` |
 
+The packages are not signed. `SHA256SUMS` in the release has their checksums.
+
+`packaging/build.sh` builds every package in containers and puts them in `dist/`.
 It needs Podman or Docker, and `org.flatpak.Builder` for the Flatpak. `packaging/build.sh --help` lists the options.
 `packaging/test.sh` installs the rpm, deb and Arch packages in clean containers and starts the program.
 
