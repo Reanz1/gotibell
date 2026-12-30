@@ -6,7 +6,7 @@ pkgdesc='Unofficial Gotify client for the KDE Plasma system tray'
 arch=('x86_64')
 url='https://github.com/Reanz1/gotibell'
 license=('MIT' 'Apache-2.0' 'BSD-3-Clause' 'ISC' 'Unicode-3.0' 'Unlicense' 'Zlib')
-depends=('gcc-libs' 'glibc' 'hicolor-icon-theme' 'kirigami' 'layer-shell-qt'
+depends=('glibc' 'hicolor-icon-theme' 'kirigami' 'layer-shell-qt' 'libgcc' 'libstdc++'
          'qqc2-desktop-style' 'qt6-base' 'qt6-declarative' 'qt6-svg')
 makedepends=('cargo' 'cmake')
 # C code in the Rust dependencies does not link with makepkg's LTO flags.
